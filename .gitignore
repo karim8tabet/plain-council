@@ -28,6 +28,3 @@ Thumbs.db
 
 # Claude Code local settings
 .claude/settings.local.json
-
-# Serena local tool config
-.serena/
