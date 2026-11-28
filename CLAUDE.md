@@ -118,3 +118,6 @@ Implications for the repo:
 - Keep scope small enough to finish and demo by Friday night.
 - After each major step, explain what you changed and why, so I can explain it to judges.
 - Keep README credits and `docs/` up to date as we go.
+
+## 10. Testing
+- Run Python tests from pipeline/: cd pipeline; ..\.venv\Scripts\python -m pytest
